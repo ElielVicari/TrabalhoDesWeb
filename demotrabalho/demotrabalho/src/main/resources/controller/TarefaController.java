@@ -29,7 +29,7 @@ public class TarefaController {
     @PutMapping("/{id}")
     public Tarefa atualizarTarefa(@PathVariable Long id, @RequestBody Tarefa nova) {
         return tarefaRepository.findById(id).map(tarefa -> {
-            tarefa.setTitulo(nova.getTitulo());
+            tarefa.setNome(nova.getNome());
             tarefa.setResponsavel(nova.getResponsavel());
             tarefa.setDataEntrega(nova.getDataEntrega());
             return tarefaRepository.save(tarefa);

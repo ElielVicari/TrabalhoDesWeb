@@ -1,0 +1,4 @@
+com\example\demotrabalho\controller\TarefaController.class
+com\example\demotrabalho\repository\TarefaRepository.class
+com\example\demotrabalho\DemotrabalhoApplication.class
+com\example\demotrabalho\model\Tarefa.class
